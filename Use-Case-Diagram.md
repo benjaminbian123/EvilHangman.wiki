@@ -1,1 +1,1 @@
-![User Case](https://github.com/benjaminbian123/EvilHangman/blob/master/User_Case.jpg)
+![](https://github.com/benjaminbian123/EvilHangman/blob/master/UC(oosd).png?raw=true)![User Case]
