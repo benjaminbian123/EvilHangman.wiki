@@ -1,0 +1,1 @@
+![Activity diagram](https://github.com/benjaminbian123/EvilHangman/blob/master/activity_diagram.png)
