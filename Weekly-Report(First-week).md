@@ -17,7 +17,7 @@ Mr.Pattanan
 ***
 Mr.Benjamin
 * Draft [Use Case diagram](https://github.com/benjaminbian123/EvilHangman/wiki/Use-Case-Diagram)
-* Draft Activity Diagram
+* Draft [Activity Diagram](https://github.com/benjaminbian123/EvilHangman/wiki/Activity-Diagram)
 
 ***
 Mr.Korawich
