@@ -20,5 +20,5 @@ Mr.Benjamin
 
 ***
 Mr.Korawich
-* Draft Sequence Diagram
+* Draft [Sequence diagram](https://github.com/benjaminbian123/EvilHangman/wiki/Sequence-diagram)
 * Write Weekly Report(First week)
