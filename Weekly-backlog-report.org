@@ -1,8 +1,37 @@
 |Day|Sprint|Date|Add|Complete / Archived|Remain|
-|1|1|13 / 3 / 2017| 4 | 0 |  4	|
-|2|1|14 / 3 / 2017| 0 | 0 |  4	|	
-|3|1|15 / 3 / 2017| 0 | 0 |  4	|		
-|4|1|16 / 3 / 2017| 0 | 1 |  3	|		
-|5|1|17 / 3 / 2017| 0 | 1 |  2	|		
-|6|1|18 / 3 / 2017| 0 | 1 |  1	|		
-|7|1|19 / 3 / 2017| 0 | 1 |  0	|		
+|1|1|13/3/2017| 6 | 0 |  6	|
+|2|1|14/3/2017| 0 | 0 |  6	|	
+|3|1|15/3/2017| 2 | 4 |  4	|		
+|4|1|16/3/2017| 1 | 2 |  3	|		
+|5|1|17/3/2017| 0 | 2 |  1	|		
+|6|1|18/3/2017| 1 | 1 |  1	|		
+|7|1|19/3/2017| 0 | 1 |  0	|
+|-+-+-------------+---+---+-----|
+***
+*** *** *** Activities
+|Backlog card|Date|Action|By|
+|Design class diagram|13/3/2017|Create in Backlog| Mr. Pattanan|
+|Create class diagram|13/3/2017|Create in Backlog| Mr. Pattanan|
+|Design usecase diagram|13/3/2017|Created in Backlog| Mr. Benjamin|
+|Create usecase diagram|13/3/2017|Created in Backlog| Mr. Benjamin|
+|Design sequence diagram|13/3/2017|Created in Backlog| Mr. Korawich|
+|Create sequence diagram|13/3/2017|Created in Backlog| Mr. Korawich|
+|Design class diagram|14/3/2017|Moved to doing| Mr. Pattanan|
+|Create class diagram|14/3/2017|Moved to doing| Mr. Pattanan|
+|Design usecase diagram|14/3/2017|Moved to doing| Mr. Benjamin|
+|Create usecase diagram|14/3/2017|Moved to doing| Mr. Benjamin|
+|Design sequence diagram|14/3/2017|Moved to doing| Mr. Korawich|
+|Design class diagram|15/3/2017|Moved to done| Mr. Pattanan|
+|Create class diagram|15/3/2017|Moved to done| Mr. Pattanan|
+|Design usecase diagram|15/3/2017|Moved to done| Mr. Benjamin|
+|Create usecase diagram|15/3/2017|Moved to done| Mr. Benjamin|
+|Design activity diagram|15/3/2017|Created in Backlog| Mr. Benjamin|
+|Create activity diagram|15/3/2017|Created in Backlog| Mr. Benjamin|
+|Design sequence diagram|16/3/2017|Moved to done| Mr. Korawich|
+|Create sequence diagram|16/3/2017|Moved to done| Mr. Korawich|
+|Fix sequence diagram|16/3/2017|Create in Backlog| Mr. Korawich|
+|Design activity diagram|17/3/2017|Moved to done| Mr. Korawich|
+|Create activity diagram|17/3/2017|Moved to done| Mr. Korawich|
+|Fix sequence diagram|18/3/2017|Moved to done| Mr. Korawich|
+|Fix activity diagram|18/3/2017|Created in Backlog| Mr. Benjamin|
+|Fix activity diagram|19/3/2017|Moved to done| Mr. Benjamin|		
