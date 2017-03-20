@@ -11,7 +11,7 @@ In the following week, we will finalized all the four diagrams.
 ***
 Mr.Pattanan
 * Draft [Class diagram](https://github.com/benjaminbian123/EvilHangman/wiki/Class-Diagram)
-* Write Weekly Backlog Report(first week)
+* Write [Weekly Backlog Report(first week)](https://github.com/benjaminbian123/EvilHangman/wiki/Weekly-backlog-report)
 
 ***
 Mr.Benjamin
@@ -21,4 +21,4 @@ Mr.Benjamin
 ***
 Mr.Korawich
 * Draft [Sequence diagram](https://github.com/benjaminbian123/EvilHangman/wiki/Sequence-diagram)
-* Write Weekly Report(First week)
+* Write [Weekly Report(First week)](https://github.com/benjaminbian123/EvilHangman/wiki/Weekly-Report(First-week))
