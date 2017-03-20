@@ -10,7 +10,7 @@ In the following week, we will finalized all the four diagrams.
 
 ***
 Mr.Pattanan
-* Draft Class Diagram
+* Draft [Class diagram](https://github.com/benjaminbian123/EvilHangman/wiki/Class-Diagram)
 * Write Weekly Backlog Report(first week)
 
 ***
