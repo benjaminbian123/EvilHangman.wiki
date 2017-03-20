@@ -1,1 +1,0 @@
-![](EvilHangman/UC(oosd).png)
