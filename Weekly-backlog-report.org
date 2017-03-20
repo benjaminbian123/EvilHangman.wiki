@@ -7,8 +7,8 @@
 |6|1|18/3/2017| 1 | 1 |  1	|		
 |7|1|19/3/2017| 0 | 1 |  0	|
 |-+-+-------------+---+---+-----|
-***
-*** *** *** Activities
+-------------------------------------------------------------------
+*** Activities
 |Backlog card|Date|Action|By|
 |Design class diagram|13/3/2017|Create in Backlog| Mr. Pattanan|
 |Create class diagram|13/3/2017|Create in Backlog| Mr. Pattanan|
