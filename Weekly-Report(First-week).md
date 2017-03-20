@@ -1,7 +1,8 @@
 Weekly Report
 
-This week we have done three kinds of UML diagrams.(Draft version) <br>
+This week we have done four kinds of UML diagrams.(Draft version) <br>
 User-case Diagram(Benjamin)<br>
+Activity Diagram(Benjamin)<br>
 Class Diagram (Pattanan) <br>
 Sequence Diagram(Korawich) <br>
 
