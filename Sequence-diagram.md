@@ -1,0 +1,1 @@
+![sequence diagram](https://github.com/benjaminbian123/EvilHangman/blob/master/sequence_diagram.png)
