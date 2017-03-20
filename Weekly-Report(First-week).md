@@ -8,3 +8,17 @@ Sequence Diagram(Korawich) <br>
 <br>
 In the following week, we will finalized all the four diagrams.  
 
+***
+Mr.Pattanan
+* Draft Class Diagram
+* Write Weekly Backlog Report(first week)
+
+***
+Mr.Benjamin
+* Draft User-Case Diagram
+* Draft Activity Diagram
+
+***
+Mr.Korawich
+* Draft Sequence Diagram
+* Write Weekly Report(First week)
