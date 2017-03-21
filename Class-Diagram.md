@@ -1,1 +1,1 @@
-![Class Diagram](https://github.com/benjaminbian123/EvilHangman/blob/master/Class-Diagram.png)
+![Class Diagram](https://github.com/benjaminbian123/EvilHangman/blob/master/Class%20Diagram0.png)
